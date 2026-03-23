@@ -1,0 +1,273 @@
+.instant {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 6px rgba($color: #000000, $alpha: 0.16);
+  &.new {
+    .instant {
+      &__body {
+        &-text {
+          margin: 0;
+        }
+      }
+    }
+    .button {
+      margin: 0;
+    }
+  }
+  &__head {
+    display: flex;
+    flex-direction: column;
+  }
+  &__title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 20px;
+    text-align: center;
+    background-color: $primary;
+    h6 {
+      font-size: 15px;
+      line-height: 18px;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: $white;
+    }
+  }
+  &__btns {
+    background: $white;
+    width: 100%;
+    display: flex;
+    box-sizing: border-box;
+  }
+  &__btn {
+    position: relative;
+    width: 50%;
+    text-align: center;
+    box-sizing: border-box;
+    input {
+      cursor: pointer;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      appearance: none;
+      opacity: 0;
+      &:checked + label {
+        background: $primary;
+        color: $white;
+      }
+    }
+    label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 15px;
+      line-height: 18px;
+      font-family: $mainFont;
+      color: $primary;
+      font-weight: 800;
+      background: $white;
+      background-color: rgba($color: #6ba8a8, $alpha: 0.1);
+      height: 45px;
+      box-sizing: border-box;
+      @include transition;
+      text-transform: uppercase;
+    }
+  }
+  &__select {
+    width: 100%;
+    position: relative;
+    &-icon {
+      pointer-events: none;
+      position: absolute;
+      top: 50%;
+      right: 15px;
+      width: 12px;
+      height: 6px;
+      @include transformY;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+    select {
+      width: 100%;
+      background: $white;
+      appearance: none;
+      -webkit-appearance: none;
+      padding: 10px 20px;
+      box-sizing: border-box;
+      font-size: 16px;
+      line-height: 24px;
+      color: $textColor;
+      font-family: $mainFont;
+      font-weight: 400;
+      border: 1px solid $primary;
+      border-radius: 8px;
+    
+    }
+  }
+  &__selects {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+    .instant__select {
+      width: calc(70% - 6px);
+      max-width: 245px;
+      &:first-child {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 15px;
+      }
+      &:last-child {
+        width: calc(30% - 6px);
+        max-width: 100px;
+      }
+    }
+  }
+  &__body {
+    background: $white;
+    padding: 20px;
+    box-sizing: border-box;
+    &-text {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+  }
+  &__radios {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+  }
+  &__radio {
+    position: relative;
+    width: calc(33.3% - 5px);
+    max-width: 110px;
+    overflow: hidden;
+    input {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      appearance: none;
+      opacity: 0;
+      cursor: pointer;
+      &:checked + label {
+        background: $primary;
+        color: $white;
+      }
+    }
+    label {
+      @include transition;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 16px;
+      line-height: 20px;
+      font-family: $mainFont;
+      color: $primary;
+      font-weight: 800;
+      background: $white;
+      height: 45px;
+      box-sizing: border-box;
+      border: 1px solid $primary;
+      border-radius: 8px;
+    }
+  }
+  &__row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    &-select {
+      display: flex;
+      position: relative;
+      border: 1px solid $primary;
+      border-radius: 8px;
+      select {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        appearance: none;
+        -webkit-appearance: none;
+        box-sizing: border-box;
+        font-size: 14px;
+        line-height: 17px;
+        color: $primary;
+        font-family: $mainFont;
+        font-weight: 800;
+        background-color: transparent;
+        padding: 10px 35px 10px 15px;
+      }
+      &-currency {
+        width: 35px;
+        height: 45px;
+      }
+      &-icon {
+        pointer-events: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 35px;
+        height: 45px;
+        box-sizing: border-box;
+        position: relative;
+        &::before {
+          position: absolute;
+          left: 0;
+          top: 50%;
+          height: 25px;
+          width: 1px;
+          content: "";
+          background-color: #ededed;
+          transform: translateY(-50%);
+        }
+        img {
+          width: 12px;
+          height: 6px;
+        }
+      }
+    }
+    &-input {
+      width: calc(100% - 80px);
+      max-width: 275px;
+      position: relative;
+      overflow: hidden;
+      input {
+        width: 100%;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        font-family: $mainFont;
+        font-size: 14px;
+        line-height: 19px;
+        font-weight: 500;
+        color: $textColor;
+        height: 45px;
+        border: 1px solid $primary;
+        border-radius: 8px;
+        &::placeholder {
+          color: $textColor;
+        }
+      }
+    }
+  }
+  .button {
+    width: 100%;
+    height: 45px;
+    margin-top: 15px;
+  }
+}

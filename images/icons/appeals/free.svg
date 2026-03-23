@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="0 0 16 12">
+  <g id="Icon_Frame" data-name="Icon Frame" transform="translate(0 0.228)">
+    <rect id="Icon_Frame_Frame_Background_" data-name="Icon Frame [Frame Background]" width="16" height="11" transform="translate(0 -0.228)" fill="none"/>
+    <path id="Vector" d="M3.488,2.747h8.72V8.241H3.488ZM13.952,0A1.79,1.79,0,0,1,15.7,1.831V4.12a1.342,1.342,0,0,0-1.308,1.373A1.342,1.342,0,0,0,15.7,6.867V9.156a1.791,1.791,0,0,1-1.744,1.831H1.744A1.79,1.79,0,0,1,0,9.156V6.867A1.342,1.342,0,0,0,1.308,5.494,1.342,1.342,0,0,0,0,4.12V1.831A1.789,1.789,0,0,1,1.744,0ZM2.616,8.241a.894.894,0,0,0,.872.916h8.72a.894.894,0,0,0,.872-.916V2.747a.894.894,0,0,0-.872-.916H3.488a.894.894,0,0,0-.872.916Z" transform="translate(0 0.785)" fill="#6ba8a8"/>
+  </g>
+</svg>

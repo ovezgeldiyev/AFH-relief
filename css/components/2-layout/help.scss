@@ -1,0 +1,141 @@
+.help {
+  padding: 50px 0;
+  &__inner {
+    &-title {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      p {
+        font-weight: 500;
+      }
+    }
+    &-slider {
+      margin: 0 -10px;
+    }
+    .slick {
+      &-track {
+        display: flex !important;
+      }
+      &-slide {
+        height: unset !important;
+        margin: 0 10px;
+      }
+      &-dots {
+        display: none;
+      }
+      &-list {
+        overflow: visible !important;
+      }
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+  &Item {
+    display: flex !important;
+    flex-direction: column;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: $white;
+    position: relative;
+    box-shadow: 0 3px 6px rgba($color: #000000, $alpha: 0.16);
+    &__price {
+      position: absolute;
+      top: 0;
+      right: 0;
+      font-size: 25px;
+      line-height: 100%;
+      font-weight: 700;
+      text-align: center;
+      min-width: 86px;
+      height: 40px;
+      background-color: $primary;
+      border-radius: 0 0 0 8px;
+      padding: 5px 10px;
+      z-index: 2;
+      color: $white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    &__content {
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    &__image {
+      width: 100%;
+      padding-bottom: 52%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    h3 {
+      font-weight: 900;
+      margin-bottom: 20px;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    p {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 30px;
+    }
+    .button {
+      width: 100%;
+    }
+  }
+}
+// 930px
+@mixin help-md-lg {
+  .help {
+    padding: 50px 0 40px;
+    &__inner {
+      &-slider {
+        padding-bottom: 40px;
+      }
+      .slick {
+        &-dots {
+          bottom: 0;
+          display: flex;
+          justify-content: center;
+          li {
+            transition: 0.3s ease;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin: 0 4px;
+            background-color: $white;
+            border: 1px solid $red;
+            display: flex;
+            &.slick-active {
+              background-color: $red;
+            }
+            button {
+              width: 100%;
+              height: 100%;
+              opacity: 0;
+              padding: 0;
+              background-color: transparent;
+              &::before {
+                display: none;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

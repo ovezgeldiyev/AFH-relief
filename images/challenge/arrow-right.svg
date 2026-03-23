@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g id="Component_342_2" data-name="Component 342 – 2" transform="translate(30 30) rotate(180)">
+    <circle id="Ellipse_2" data-name="Ellipse 2" cx="15" cy="15" r="15" transform="translate(30 30) rotate(180)" fill="none"/>
+    <path id="Icon_awesome-arrow-right" data-name="Icon awesome-arrow-right" d="M5.1,3.431,5.7,2.836a.64.64,0,0,1,.908,0l5.206,5.2a.64.64,0,0,1,0,.908L6.6,14.153a.64.64,0,0,1-.908,0L5.1,13.559a.643.643,0,0,1,.011-.919L8.339,9.566H.643A.641.641,0,0,1,0,8.923V8.066a.641.641,0,0,1,.643-.643h7.7L5.112,4.349A.639.639,0,0,1,5.1,3.431Z" transform="translate(20.998 23.342) rotate(180)" fill="#fff"/>
+  </g>
+</svg>

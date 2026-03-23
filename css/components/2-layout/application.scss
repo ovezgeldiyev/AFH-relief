@@ -1,0 +1,150 @@
+.application {
+  padding: 40px 0;
+  position: relative;
+  &__bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+    img {
+      @include fullImage;
+    }
+  }
+  &__inner {
+    position: relative;
+    z-index: 3;
+    overflow: hidden;
+    width: 100%;
+    animation: 0.2s linear fadeUp;
+    display: none;
+    box-sizing: border-box;
+    &.active {
+      display: block;
+    }
+  }
+  &Form {
+    width: 100%;
+    max-width: 600px;
+    background-color: $white;
+    border-radius: 8px;
+    padding: 30px 40px 40px;
+    box-shadow: 0 3px 6px rgba($black, 0.16);
+    &__steps {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      margin-bottom: 30px;
+      &::before {
+        position: absolute;
+        top: 50%;
+        left: 2px;
+        width: calc(100% - 4px);
+        height: 0;
+        content: "";
+        border-top: 2px dashed #e6e5e5;
+      }
+      span {
+        width: 30px;
+        height: 30px;
+        background-color: #e6e5e5;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 16px;
+        line-height: 100%;
+        font-weight: 600;
+        color: #9f9f9f;
+        position: relative;
+        z-index: 2;
+        cursor: pointer;
+        &.active {
+          color: $white;
+          background-color: $primary;
+        }
+      }
+    }
+    &__back {
+      font-size: 12px;
+      line-height: 15px;
+      font-weight: 700;
+      padding-left: 16px;
+      position: relative;
+      text-transform: uppercase;
+      display: inline-block;
+      color: $primary;
+      cursor: pointer;
+      &::before {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 8px;
+        height: 8px;
+        border-top: 2px solid $primary;
+        border-right: 2px solid $primary;
+        content: "";
+        -webkit-transition: 0.3s ease;
+        transition: 0.3s ease;
+        transform: translateY(-60%) rotate(-135deg);
+      }
+    }
+    &__title {
+      margin-bottom: 15px;
+      h3 {
+        margin-bottom: 15px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    &__row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -10px;
+    }
+    &__foot {
+      padding-top: 15px;
+    }
+    .input {
+      &__outer {
+        width: calc(50% - 20px);
+        margin: 15px 10px;
+        &.big {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin application-xsm-sm {
+  .application {
+    padding: 30px 0 40px;
+    &__bg {
+      display: none;
+    }
+    &Form {
+      padding: 0;
+      box-shadow: unset;
+    }
+  }
+}
+// 380px
+@mixin application-xxxsm-xxsm {
+  .application {
+    &Form {
+      .input {
+        &__outer {
+          width: 100%;
+        }
+      }
+    }
+  }
+}

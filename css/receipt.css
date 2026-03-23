@@ -1,0 +1,738 @@
+@import "https://use.typekit.net/hkl7gdl.css";
+:root {
+  --bgColor: #ffffff;
+  --textColor: #2c2c2c;
+  --itemBg: #f8f7f7;
+  --itemBg2: #f2f2f2;
+  --itemText: #8f8f8fd7;
+  --itemDebit: #4d4641;
+  --linkColor: #c80001;
+  --footText: #888888;
+}
+
+html[data-theme=dark] {
+  --bgColor: #2c2c2c;
+  --textColor: #ffffff;
+  --itemBg: #454545;
+  --itemBg2: #424242;
+  --itemText: #ffffff6c;
+  --itemDebit: #ffffff;
+  --linkColor: #408888;
+  --footText: #ffffff;
+}
+
+html, body {
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+button {
+  outline: none;
+}
+
+button:focus {
+  outline: none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/*** 
+====================================================================
+Global Settings
+====================================================================
+   ***/
+body {
+  font-family: "proxima-nova", sans-serif;
+  font-size: 16px;
+  color: #4d4641;
+  line-height: 24px;
+  font-weight: 400;
+  background: #fff;
+}
+body.active {
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+  opacity: 1;
+  color: #4d4641;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+a:hover {
+  opacity: 0.88;
+}
+
+ul li {
+  list-style: none;
+}
+
+.auto__container {
+  position: relative;
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+input[type=search]::-webkit-search-decoration,
+input[type=search]::-webkit-search-cancel-button,
+input[type=search]::-webkit-search-results-button,
+input[type=search]::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+}
+
+html[dir=rtl] .receiptIntro__bg {
+  -webkit-transform: scaleX(-1);
+          transform: scaleX(-1);
+}
+html[dir=rtl] .receiptMain__head-row {
+  margin-right: 0;
+  margin-left: 20px;
+}
+html[dir=rtl] .receiptMain__head-row span {
+  margin: 0 0 0 10px;
+}
+html[dir=rtl] .receiptItem__row span {
+  margin-right: 0;
+  margin-left: 20px;
+}
+html[dir=rtl] .receiptGift__row h6 {
+  margin: 0 0 0 4px;
+}
+
+.receipt {
+  overflow: hidden;
+  background: var(--bgColor);
+  color: var(--textColor);
+  font-family: "proxima-nova", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.receipt h1 {
+  font-size: 65px;
+  line-height: 90%;
+  font-weight: 900;
+  color: #fff;
+}
+.receipt h2 {
+  font-size: 35px;
+  line-height: 110%;
+  font-weight: 900;
+}
+.receipt h4 {
+  font-size: 24px;
+  line-height: 40px;
+  font-weight: 800;
+}
+.receipt h5 {
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 900;
+}
+.receipt h6 {
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 600;
+}
+.receipt .auto__container {
+  padding: 0 20px;
+}
+.receiptTop {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  padding: 40px 0;
+}
+.receiptTop__logo {
+  width: 186px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  position: relative;
+}
+html[data-theme=dark] .receiptTop__logo img {
+  opacity: 0;
+}
+html[data-theme=dark] .receiptTop__logo img.light {
+  opacity: 1;
+}
+.receiptTop__logo img {
+  width: 100%;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+.receiptTop__logo img.light {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+.receiptIntro {
+  width: 100%;
+  position: relative;
+}
+.receiptIntro__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.receiptIntro__bg::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  content: "";
+  background: -webkit-gradient(linear, left top, right top, from(#000000), to(#00000000));
+  background: linear-gradient(90deg, #000000 0%, #00000000 100%);
+}
+.receiptIntro__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -o-object-fit: cover;
+}
+.receiptIntro__inner {
+  padding: 75px 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.receiptIntro__inner h1 {
+  position: relative;
+  z-index: 2;
+}
+.receipt__inner {
+  padding: 30px 0 40px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.receipt__inner-title {
+  margin-bottom: 30px;
+}
+.receipt__inner-title h2 {
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+.receiptMain {
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.receiptMain__head {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  color: #fff;
+  background: #af2e55;
+  padding: 14px 20px;
+}
+.receiptMain__head-row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-right: 12px;
+}
+.receiptMain__head-row span {
+  width: 21px;
+  height: 21px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-right: 10px;
+}
+.receiptMain__head-row span img {
+  width: 100%;
+}
+.receiptMain__head-row h6 {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+}
+.receiptGift {
+  border-radius: 8px;
+  background: #6ba8a8;
+  padding: 20px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+.receiptGift__row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 10px;
+}
+.receiptGift__row span {
+  width: 106px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.receiptGift__row span img {
+  width: 100%;
+}
+.receiptGift__row h6 {
+  font-weight: 600;
+  margin-right: 4px;
+}
+.receiptGift h5 {
+  margin-bottom: 10px;
+}
+.receiptGift p {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.receiptInfo {
+  margin-bottom: 40px;
+}
+.receiptInfo p {
+  margin-bottom: 30px;
+}
+.receiptInfo p:last-child {
+  margin: 0;
+}
+.receiptInfo p a {
+  color: var(--linkColor);
+}
+.receiptInfo h6 {
+  font-weight: 700;
+}
+.receiptCause__row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+.receiptCause h4 {
+  margin-bottom: 20px;
+}
+.receiptCard {
+  width: calc(33.3% - 8px);
+  max-width: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  position: relative;
+  color: #fff;
+}
+.receiptCard:hover {
+  opacity: 1;
+}
+.receiptCard:hover img {
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+}
+.receiptCard::before {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  content: "";
+  z-index: 1;
+  background: -webkit-gradient(linear, left top, left bottom, from(#17161600), to(#171616));
+  background: linear-gradient(180deg, #17161600 0%, #171616 100%);
+  pointer-events: none;
+}
+.receiptCard__inner {
+  width: 100%;
+  padding-bottom: 100%;
+  position: relative;
+}
+.receiptCard__inner img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -o-object-fit: cover;
+  -webkit-transition: 0.4s ease;
+  transition: 0.4s ease;
+}
+.receiptCard__content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 20px;
+  z-index: 2;
+  text-align: center;
+}
+.receiptItem {
+  background: var(--itemBg);
+  padding: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+.receiptItem:nth-child(even) {
+  background: var(--itemBg2);
+}
+.receiptItem__col {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.receiptItem__row {
+  padding: 10px 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+.receiptItem__row span {
+  width: 38px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-right: 20px;
+  position: relative;
+}
+html[data-theme=dark] .receiptItem__row span img {
+  opacity: 0;
+}
+html[data-theme=dark] .receiptItem__row span img.light {
+  opacity: 1;
+}
+.receiptItem__row span img {
+  width: 100%;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+.receiptItem__row span img.light {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+.receiptItem__row p {
+  font-size: 14px;
+  line-height: 16px;
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  color: var(--itemDebit);
+}
+.receiptItem p {
+  margin-bottom: 10px;
+}
+.receiptItem p:last-child {
+  margin: 0;
+}
+.receiptItem p span {
+  color: var(--itemText);
+}
+.receiptItem p b {
+  font-weight: 600;
+}
+.receiptFoot {
+  color: var(--footText);
+}
+.receiptFoot__inner {
+  max-width: 800px;
+  margin: 0 auto;
+  border-top: 1px solid #d3d3d3;
+  padding: 40px 0 35px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.receiptFoot__inner p {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.receiptFoot__inner h6 {
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 5px;
+  text-align: center;
+}
+.receiptFoot__logo {
+  width: 170px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  position: relative;
+  margin-bottom: 20px;
+}
+html[data-theme=dark] .receiptFoot__logo img {
+  opacity: 0;
+}
+html[data-theme=dark] .receiptFoot__logo img.light {
+  opacity: 1;
+}
+.receiptFoot__logo img {
+  width: 100%;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+.receiptFoot__logo img.light {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+.receiptFoot__row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  margin: 0 -10px 30px;
+}
+.receiptFoot__partner {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+      align-items: center;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+  margin: 10px;
+  height: 37px;
+}
+.receiptFoot__partner img {
+  height: 100%;
+  max-width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.receiptFoot__social {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.receiptFoot__social a {
+  width: 20px;
+  height: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin: 0 12px;
+  color: var(--footText);
+}
+.receiptFoot__social a:hover {
+  opacity: 1;
+  color: var(--linkColor);
+}
+.receiptFoot__social a.sm {
+  width: 12px;
+}
+.receiptFoot__social a.big {
+  width: 22px;
+}
+.receiptFoot__social a img {
+  width: 100%;
+}
+
+@media (max-width: 1180px) {
+  h1 {
+    font-size: 55px;
+  }
+}
+@media (max-width: 930px) {
+  .receipt {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  .receipt h1 {
+    font-size: 50px;
+  }
+  .receipt h2 {
+    font-size: 30px;
+  }
+  .receipt h4 {
+    font-size: 20px;
+    line-height: 160%;
+  }
+  .receipt h5 {
+    font-size: 18px;
+    line-height: 23px;
+  }
+  .receipt h6 {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .receiptTop {
+    padding: 30px 0;
+  }
+  .receiptTop__logo {
+    width: 160px;
+  }
+}
+@media (max-width: 750px) {
+  .receipt h1 {
+    font-size: 40px;
+  }
+  .receiptMain__head {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    padding: 14px;
+  }
+  .receiptMain__head-row {
+    width: 100%;
+    margin: 0 0 5px 0;
+  }
+  .receiptItem {
+    padding: 14px;
+  }
+}
+@media (max-width: 540px) {
+  .receipt h1 {
+    font-size: 30px;
+  }
+  .receipt h2 {
+    font-size: 25px;
+  }
+  .receiptTop {
+    padding: 20px 0;
+  }
+  .receiptTop__logo {
+    width: 120px;
+  }
+  .receiptIntro__inner {
+    padding: 60px 0;
+  }
+  .receipt__inner {
+    padding: 24px 0 30px;
+  }
+  .receipt__inner-title {
+    margin-bottom: 24px;
+  }
+  .receipt__inner-title h2 {
+    margin-bottom: 10px;
+  }
+  .receiptItem__row {
+    padding: 5px 0;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .receiptItem__row span {
+    margin: 0 0 15px 0;
+  }
+  .receiptCause__row {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .receiptCard {
+    width: 100%;
+    max-width: unset;
+    margin: 0 0 15px 0;
+  }
+  .receiptCard:last-child {
+    margin: 0;
+  }
+  .receiptFoot__logo {
+    width: 140px;
+  }
+  .receiptFoot__row {
+    margin-bottom: 20px;
+  }
+  .receiptFoot__inner {
+    padding: 30px 0;
+  }
+  .receiptFoot__inner p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .receiptFoot__inner h6 {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}

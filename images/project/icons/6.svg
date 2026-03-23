@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <g id="Group_5330" data-name="Group 5330" transform="translate(-20651 22183)">
+    <path id="Rohigya1_1" data-name="Rohigya1 1" d="M0,0H42a8,8,0,0,1,8,8V50a0,0,0,0,1,0,0H8a8,8,0,0,1-8-8V0A0,0,0,0,1,0,0Z" transform="translate(20651 -22183)" fill="none"/>
+    <g id="Group_5322" data-name="Group 5322" transform="translate(20666 -22169)">
+      <path id="Path_5969" data-name="Path 5969" d="M443.826,20.786V19.568h1.462v-9.2c2.77-1.893,5.525-3.814,8.323-5.664V0h5.075l-1.009,1.394.969,1.489h-3.816V4.709c2.8,1.848,5.556,3.767,8.323,5.664v9.2h1.462v1.218h-6.374V12.747H450.2v8.039Zm11-13.114h-1.218V8.687h-.974V9.865h.974v.974h1.218V9.865h.974V8.687h-.974Z" transform="translate(-443.826 0.001)" fill="#fff"/>
+      <path id="Path_5970" data-name="Path 5970" d="M583.054,290.507l.018-3.454a4.423,4.423,0,0,0,2.237-1.133l.607-.732a4.13,4.13,0,0,0,2.8,1.865l.018,3.454Z" transform="translate(-575.502 -269.718)" fill="#fff"/>
+      <path id="Path_5971" data-name="Path 5971" d="M585.246,256.748a2.922,2.922,0,0,1-1.6,2,3.445,3.445,0,0,1-.512.18c-.044.007-.084-.028-.084-.045v-2.071a.4.4,0,0,1,.061-.061Z" transform="translate(-575.502 -242.822)" fill="#fff"/>
+      <path id="Path_5972" data-name="Path 5972" d="M647.428,256.748h2.132a.406.406,0,0,1,.061.061v2.071c0,.017-.04.052-.084.045a3.545,3.545,0,0,1-.593-.22,2.918,2.918,0,0,1-1.515-1.956" transform="translate(-636.385 -242.822)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+.donation {
+  padding: 50px 0;
+  .auto__container {
+    max-width: 1140px;
+  }
+  &__inner {
+    &-title {
+      text-align: center;
+      max-width: 850px;
+      margin: 0 auto 20px;
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -10px;
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+  &Item {
+    width: calc(33.3% - 20px);
+    margin: 10px;
+    background-color: $white;
+    padding: 30px 20px;
+    box-shadow: 0 3px 6px rgba($color: #000000, $alpha: 0.16);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 8px;
+    text-align: center;
+    &__icon {
+      width: 70px;
+      height: 70px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 20px;
+      img {
+        width: 100%;
+      }
+    }
+    h5 {
+      margin-bottom: 20px;
+      font-weight: 600;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    p {
+      font-weight: 300;
+      line-height: 20px;
+      b {
+        font-weight: 500;
+      }
+    }
+  }
+}
+// 930px
+@mixin donation-md-lg {
+  .donation {
+    padding-bottom: 40px;
+    &Item {
+      width: calc(50% - 20px);
+    }
+  }
+}
+// 650px
+@mixin donation-sm-md-extra {
+  .donation {
+    padding: 65px 0 40px;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+      }
+      &-row {
+        flex-direction: column;
+        margin: 0;
+      }
+      h2 {
+        margin-bottom: 24px;
+      }
+    }
+    &Item {
+      width: 100%;
+      margin: 0 0 20px 0;
+      min-height: 275px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}

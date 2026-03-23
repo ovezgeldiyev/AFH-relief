@@ -1,0 +1,303 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  // @include hero-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  // @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    &.ex {
+      font-size: 60px;
+      line-height: 80%;
+    }
+  }
+  h4 {
+    &.ex {
+      font-size: 80px;
+    }
+  }
+  .banner {
+    width: calc(100% - 60px);
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include intro-xlg-xxlg;
+  @include searchSec-xlg-xxlg;
+  @include contact-xlg-xxlg;
+  @include calc-xlg-xxlg;
+  @include spotlight-xlg-xxlg;
+  @include onboard-xlg-xxlg;
+  @include team-xlg-xxlg;
+  @include appeals-xlg-xxlg;
+  @include values-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    &.ex {
+      font-size: 55px;
+    }
+  }
+  h2 {
+    &.mid {
+      font-size: 40px;
+    }
+  }
+  h4 {
+    &.ex {
+      font-size: 70px;
+    }
+  }
+  .breadcrumbs {
+    display: none;
+  }
+
+  .basket {
+    &Btn {
+      width: 33px;
+      height: 33px;
+      &__icon {
+        width: 100%;
+        height: 28px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      &__number {
+        display: none;
+      }
+      b {
+        display: none;
+      }
+    }
+  }
+  .main {
+    padding-top: 60px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include footer-lg-xlg;
+  @include contact-lg-xlg;
+  @include donate-lg-xlg;
+  @include voice-lg-xlg;
+  @include spotlight-lg-xlg;
+  @include checkout-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 50px;
+    line-height: 40px;
+    &.sm {
+      font-size: 40px;
+      line-height: 35px;
+    }
+    &.ex {
+      font-size: 50px;
+    }
+  }
+  h2 {
+    &.big {
+      font-size: 50px;
+      line-height: 40px;
+    }
+  }
+  h4 {
+    &.ex {
+      font-size: 60px;
+    }
+  }
+  @include hero-md-lg;
+  @include appeals-md-lg;
+  @include impact-md-lg;
+  @include intro-md-lg;
+  @include help-md-lg;
+  @include join-md-lg;
+  @include footer-md-lg;
+  @include donation-md-lg;
+  @include searchSec-md-lg;
+  @include projects-md-lg;
+  @include reports-md-lg;
+  @include calc-md-lg;
+  @include action-md-lg;
+  @include values-md-lg;
+  @include place-md-lg;
+  @include job-md-lg;
+  @include volunteer-md-lg;
+  @include events-md-lg;
+  @include booking-md-lg;
+  @include challanges-md-lg;
+  @include voice-md-lg;
+  @include onboard-md-lg;
+
+  // book
+  @include book-md-lg;
+}
+// 750px
+@include sm-md {
+  h2 {
+    &.sm {
+      font-size: 25px;
+      line-height: 30px;
+    }
+  }
+  .auto__container {
+    padding: 0 20px;
+  }
+  .banner {
+    width: calc(100% - 40px);
+    border-radius: 8px;
+  }
+  .modall {
+    padding: 20px;
+    .journey {
+      .slick {
+        &-prev {
+          left: -10px;
+        }
+        &-next {
+          right: -10px;
+        }
+      }
+    }
+  }
+  @include hero-sm-md;
+  @include impact-sm-md;
+  @include footer-sm-md;
+  @include article-sm-md;
+  @include calc-sm-md;
+  @include donate-sm-md;
+  @include action-sm-md;
+  @include job-sm-md;
+  @include contact-sm-md;
+  @include onboard-sm-md;
+
+  @include checkout-sm-md;
+  @include team-sm-md;
+
+  // book
+  @include book-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include appeals-sm-md-extra;
+  @include donation-sm-md-extra;
+  @include projects-sm-md-extra;
+  @include reports-sm-md-extra;
+  @include team-sm-md-extra;
+  @include events-sm-md-extra;
+  @include challanges-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h2 {
+    &.sm {
+      font-size: 22px;
+      line-height: 25px;
+    }
+  }
+  h4 {
+    &.ex {
+      font-size: 95px;
+    }
+  }
+  .basket {
+    &__inner {
+      &-close {
+        right: 30px;
+      }
+      &-head {
+        padding: 20px 30px;
+      }
+      &-content {
+        padding: 0 30px;
+      }
+    }
+    &__total {
+      padding: 22px 30px;
+    }
+  }
+  .check {
+    align-items: flex-start;
+    &__box {
+      margin-top: 3px;
+    }
+  }
+  .tool {
+    margin-left: 16px;
+    &__tip {
+      font-size: 11px;
+      line-height: 14px;
+      padding: 8px 12px;
+      width: 140px;
+    }
+  }
+  .modall {
+    padding: 20px;
+    .journey {
+      .slick {
+        &-arrow {
+          display: none !important;
+        }
+      }
+    }
+  }
+  .main {
+    &.dark {
+      h2 {
+        font-size: 30px;
+      }
+    }
+  }
+  @include header-xsm-sm;
+  @include difference-xsm-sm;
+  @include impact-xsm-sm;
+  @include join-xsm-sm;
+  @include footer-xsm-sm;
+  @include faq-xsm-sm;
+  @include voice-xsm-sm;
+  @include place-xsm-sm;
+  @include searchSec-xsm-sm;
+  @include careers-xsm-sm;
+  @include donate-xsm-sm;
+  @include action-xsm-sm;
+  @include values-xsm-sm;
+  @include volunteer-xsm-sm;
+  @include application-xsm-sm;
+  @include contact-xsm-sm;
+  @include booking-xsm-sm;
+  @include spotlight-xsm-sm;
+  @include support-xsm-sm;
+
+  @include checkout-xsm-sm;
+  @include book-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  // @include hero-xxsm-xsm;
+}
+// 380px
+@include xxxsm-xxsm {
+  @include application-xxxsm-xxsm;
+  @include contact-xxxsm-xxsm;
+  @include team-xxxsm-xxsm;
+  @include job-xxxsm-xxsm;
+  @include challanges-xxxsm-xxsm;
+  @include spotlight-xxxsm-xxsm;
+  @include checkout-xxxsm-xxsm;
+}

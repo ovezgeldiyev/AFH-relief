@@ -1,0 +1,46 @@
+// colors
+$primary: #6ba8a8;
+$primary-dark: #6ba324;
+$primary-light: #7dc1c1;
+$orange: #f7d961;
+$main: #1f61ab;
+$black: #000;
+$black2: #24201d;
+$black3: #333333;
+$white: #fff;
+$blue: #7bc8eb;
+$textColor: #4d4641;
+$titleColor: #2c2c2c;
+$red: #c80001;
+$red-light: #e30f10;
+$red-dark: #af2e55;
+$gray: #8f8f8f;
+$cprimary: #0791BE;
+$cprimary-light: #19a4d1;
+
+// fonts
+$mainFont: "proxima-nova", sans-serif;
+$openSans: "Open Sans", sans-serif;
+
+:root {
+  --bgColor: #ffffff;
+  --textColor: #2c2c2c;
+  --itemBg: #f8f7f7;
+  --itemBg2: #f2f2f2;
+  --itemText: #8f8f8fd7;
+  --itemDebit: #4d4641;
+  --linkColor: #c80001;
+  --footText: #888888;
+
+}
+html[data-theme="dark"] {
+  --bgColor: #2c2c2c;
+  --textColor: #ffffff;
+  --itemBg: #454545;
+  --itemBg2: #424242;
+  --itemText: #ffffff6c;
+  --itemDebit: #ffffff;
+  --linkColor: #408888;
+  --footText: #ffffff;
+
+}

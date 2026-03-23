@@ -1,0 +1,565 @@
+@import "https://use.typekit.net/hkl7gdl.css";
+@import "./components/1-main/variables.scss";
+@import "./components/1-main/nulifier.scss";
+@import "./components/1-main/mixin.scss";
+@import "./components/3-pages/receipt.scss";
+html[dir="rtl"] {
+  .receipt {
+    &Intro {
+      &__bg {
+        transform: scaleX(-1);
+      }
+    }
+    &Main {
+      &__head {
+        &-row {
+         margin-right: 0;
+          margin-left: 20px;
+          span {
+            margin: 0 0 0 10px;
+          }
+        }
+      }
+    }
+    &Item {
+      &__row {
+        span {
+          margin-right: 0;
+          margin-left: 20px;
+        }
+      }
+    }
+    &Gift {
+      &__row {
+        h6 {
+          margin: 0 0 0 4px;
+        }
+      }
+    }
+  }
+}
+.receipt {
+  overflow: hidden;
+  background: var(--bgColor);
+  color: var(--textColor);
+  font-family: $mainFont;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+  h1 {
+    font-size: 65px;
+    line-height: 90%;
+    font-weight: 900;
+    color: $white;
+  }
+  h2 {
+    font-size: 35px;
+    line-height: 110%;
+    font-weight: 900;
+  }
+  h4 {
+    font-size: 24px;
+    line-height: 40px;
+    font-weight: 800;
+  }
+  h5 {
+    font-size: 20px;
+    line-height: 25px;
+    font-weight: 900;
+  }
+  h6 {
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: 600;
+  }
+  .auto__container {
+    padding: 0 20px;
+  }
+  &Top {
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    &__logo {
+      width: 186px;
+      display: flex;
+      position: relative;
+      @include darkIn {
+        img {
+          opacity: 0;
+          &.light {
+            opacity: 1;
+          }
+        }
+      }
+      img {
+        width: 100%;
+        transition: 0.3s ease;
+        &.light {
+          position: absolute;
+          top: 0;
+          left: 0;
+          opacity: 0;
+        }
+      }
+    }
+  }
+  &Intro {
+    width: 100%;
+    position: relative;
+    &__bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      &::before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        content: "";
+        background: linear-gradient(90deg, #000000 0%, #00000000 100%);
+      }
+      img {
+        @include fullImage;
+      }
+    }
+    &__inner {
+      padding: 75px 0;
+      max-width: 800px;
+      margin: 0 auto;
+      h1 {
+        position: relative;
+        z-index: 2;
+      }
+    }
+  }
+  &__inner {
+    padding: 30px 0 40px;
+    max-width: 800px;
+    margin: 0 auto;
+    &-title {
+      margin-bottom: 30px;
+      h2 {
+        text-transform: uppercase;
+        margin-bottom: 15px;
+      }
+    }
+  }
+  &Main {
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    &__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: $white;
+      background: #af2e55;
+      padding: 14px 20px;
+      &-row {
+        display: flex;
+        align-items: center;
+        margin-right: 12px;
+        span {
+          width: 21px;
+          height: 21px;
+          display: flex;
+          margin-right: 10px;
+          img {
+            width: 100%;
+          }
+        }
+        h6 {
+          flex: 1;
+        }
+      }
+    }
+  }
+  &Gift {
+    border-radius: 8px;
+    background: #6ba8a8;
+    padding: 20px;
+    color: $white;
+    margin-bottom: 30px;
+    &__row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      span {
+        width: 106px;
+        display: flex;
+        img {
+          width: 100%;
+        }
+      }
+      h6 {
+        font-weight: 600;
+        margin-right: 4px;
+      }
+    }
+    h5 {
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 600;
+    }
+  }
+  &Info {
+    margin-bottom: 40px;
+    p {
+      margin-bottom: 30px;
+      &:last-child {
+        margin: 0;
+      }
+      a {
+        color: var(--linkColor);
+      }
+    }
+    h6 {
+      font-weight: 700;
+    }
+  }
+  &Cause {
+    &__row {
+      display: flex;
+      justify-content: space-between;
+    }
+    h4 {
+      margin-bottom: 20px;
+    }
+  }
+  &Card {
+    width: calc(33.3% - 8px);
+    max-width: 250px;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+    color: $white;
+    &:hover {
+      opacity: 1;
+      img {
+        transform: scale(1.1);
+      }
+    }
+    &::before {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 50%;
+      content: "";
+      z-index: 1;
+      background: linear-gradient(180deg, #17161600 0%, #171616 100%);
+      pointer-events: none;
+    }
+    &__inner {
+      width: 100%;
+      padding-bottom: 100%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.4s ease;
+      }
+    }
+    &__content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 30px 20px;
+      z-index: 2;
+      text-align: center;
+    }
+  }
+  &Item {
+    background: var(--itemBg);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    &:nth-child(even) {
+      background: var(--itemBg2);
+    }
+    &__col {
+      display: flex;
+      flex-direction: column;
+    }
+    &__row {
+      padding: 10px 0;
+      display: flex;
+      align-items: flex-start;
+      span {
+        width: 38px;
+        display: flex;
+        margin-right: 20px;
+        position: relative;
+        @include darkIn {
+          img {
+            opacity: 0;
+            &.light {
+              opacity: 1;
+            }
+          }
+        }
+        img {
+          width: 100%;
+          transition: 0.3s ease;
+          &.light {
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+          }
+        }
+      }
+      p {
+        font-size: 14px;
+        line-height: 16px;
+        flex: 1;
+        color: var(--itemDebit);
+      }
+    }
+    p {
+      margin-bottom: 10px;
+      &:last-child {
+        margin: 0;
+      }
+      span {
+        color: var(--itemText);
+      }
+      b {
+        font-weight: 600;
+      }
+    }
+  }
+  &Foot {
+    color: var(--footText);
+    &__inner {
+      max-width: 800px;
+      margin: 0 auto;
+      border-top: 1px solid #d3d3d3;
+      padding: 40px 0 35px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      p {
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+      h6 {
+        text-transform: uppercase;
+        font-weight: 600;
+        margin-bottom: 5px;
+        text-align: center;
+      }
+    }
+    &__logo {
+      width: 170px;
+      display: flex;
+      position: relative;
+      margin-bottom: 20px;
+      @include darkIn {
+        img {
+          opacity: 0;
+          &.light {
+            opacity: 1;
+          }
+        }
+      }
+      img {
+        width: 100%;
+        transition: 0.3s ease;
+        &.light {
+          position: absolute;
+          top: 0;
+          left: 0;
+          opacity: 0;
+        }
+      }
+    }
+    &__row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 0 -10px 30px;
+    }
+    &__partner {
+      display: flex;
+      -webkit-box-align: center;
+      align-items: center;
+      justify-content: flex-start;
+      margin: 10px;
+      height: 37px;
+      img {
+        height: 100%;
+        max-width: 100%;
+        object-fit: contain;
+      }
+    }
+    &__social {
+      display: flex;
+      a {
+        width: 20px;
+        height: 20px;
+        display: flex;
+        margin: 0 12px;
+        color: var(--footText);
+        &:hover {
+          opacity: 1;
+          color: var(--linkColor);
+        }
+        &.sm {
+          width: 12px;
+        }
+        &.big {
+          width: 22px;
+        }
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  h1 {
+    font-size: 55px;
+  }
+}
+// 930px
+@include md-lg {
+  .receipt {
+    font-size: 16px;
+    line-height: 22px;
+    h1 {
+      font-size: 50px;
+    }
+    h2 {
+      font-size: 30px;
+    }
+    h4 {
+      font-size: 20px;
+      line-height: 160%;
+    }
+    h5 {
+      font-size: 18px;
+      line-height: 23px;
+    }
+    h6 {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    &Top {
+      padding: 30px 0;
+      &__logo {
+        width: 160px;
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .receipt {
+    h1 {
+      font-size: 40px;
+    }
+    &Main {
+      &__head {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px;
+        &-row {
+          width: 100%;
+          margin: 0 0 5px 0;
+        }
+      }
+    }
+    &Item {
+      padding: 14px;
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .receipt {
+    h1 {
+      font-size: 30px;
+    }
+    h2 {
+      font-size: 25px;
+    }
+    &Top {
+      padding: 20px 0;
+      &__logo {
+        width: 120px;
+      }
+    }
+    &Intro {
+      &__inner {
+        padding: 60px 0;
+      }
+    }
+    &__inner {
+      padding: 24px 0 30px;
+      &-title {
+        margin-bottom: 24px;
+        h2 {
+          margin-bottom: 10px;
+        }
+      }
+    }
+    &Item {
+      &__row {
+        padding: 5px 0;
+        flex-direction: column;
+        span {
+          margin: 0 0 15px 0;
+        }
+      }
+    }
+    &Cause {
+      &__row {
+        flex-direction: column;
+      }
+    }
+    &Card {
+      width: 100%;
+      max-width: unset;
+      margin: 0 0 15px 0;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    &Foot {
+      &__logo {
+        width: 140px;
+      }
+      &__row {
+        margin-bottom: 20px;
+      }
+      &__inner {
+        padding: 30px 0;
+        p {
+          font-size: 14px;
+          line-height: 20px;
+        }
+        h6 {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+@import "https://use.typekit.net/hkl7gdl.css";
+
+// 1-main components
+@import "./components/1-main/variables.scss";
+@import "./components/1-main/mixin.scss";
+@import "./components/1-main/nulifier.scss";
+// 2-layout components
+@import "./components/2-layout/components.scss";
+@import "./components/2-layout/header.scss";
+@import "./components/2-layout/nav.scss";
+@import "./components/2-layout/footer.scss";
+@import "./components/2-layout/help.scss";
+@import "./components/2-layout/join.scss";
+@import "./components/2-layout/search.scss";
+@import "./components/2-layout/instant.scss";
+@import "./components/2-layout/donate.scss";
+@import "./components/2-layout/voice.scss";
+@import "./components/2-layout/faq.scss";
+@import "./components/2-layout/place.scss";
+@import "./components/2-layout/application.scss";
+@import "./components/2-layout/team.scss";
+
+// 3-pages components
+@import "./components/3-pages/index.scss";
+@import "./components/3-pages/reports.scss";
+@import "./components/3-pages/contact.scss";
+@import "./components/3-pages/donation.scss";
+@import "./components/3-pages/checkout.scss";
+@import "./components/3-pages/calc.scss";
+@import "./components/3-pages/projects.scss";
+@import "./components/3-pages/article.scss";
+@import "./components/3-pages/careers.scss";
+@import "./components/3-pages/volunteer.scss";
+@import "./components/3-pages/events.scss";
+@import "./components/3-pages/fundrasing.scss";
+@import "./components/3-pages/book.scss";
+@import "./components/3-pages/challenge.scss";
+@import "./components/3-pages/ramadan.scss";
+@import "./components/3-pages/project-page.scss";
+@import "./components/3-pages/fund.scss";
+@import "./components/3-pages/partnership.scss";
+
+
+// responsive
+@import "./components/2-layout/responsive.scss";
+// slick
+@import "./components/2-layout/slick-theme.scss";
+@import "./components/2-layout/slick.scss";
+@import "./main2.css";

@@ -1,0 +1,273 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background-color: $white;
+  box-shadow: 0 3px 6px rgba($color: #000000, $alpha: 0.16);
+  &.big {
+    background-color: transparent;
+    box-shadow: unset;
+    .header {
+      &__inner {
+        padding: 20px 0;
+        height: unset;
+        border-bottom: 1px solid rgba($white, 0.3);
+        &-logo {
+          img {
+            opacity: 0;
+            &.light {
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+    .nav {
+      &__inner {
+        &-link {
+          color: $white;
+          &::before {
+            border-color: $white;
+          }
+        }
+        &-buttons {
+          &::before {
+            background-color: $white;
+          }
+        }
+      }
+    }
+    .search {
+      &Btn {
+        svg {
+          color: $white;
+        }
+      }
+    }
+    .basket {
+      &Btn {
+        &__icon {
+          color: $white;
+        }
+      }
+    }
+  }
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+  }
+  &__inner {
+    padding: 0;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    &-back {
+      display: flex;
+      align-items: center;
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 500;
+      cursor: pointer;
+      background: transparent;
+      color: $textColor;
+      @include transition;
+      &:hover {
+        opacity: 1;
+        span {
+          text-decoration: underline;
+        }
+        svg {
+          transform: translateX(-2px);
+        }
+      }
+      svg {
+        width: 11px;
+        height: 11px;
+        transition: 0.3s ease;
+        margin-right: 10px;
+      }
+      span {
+        transition: 0.3s ease;
+      }
+    }
+    &-main {
+      display: flex;
+      justify-content: flex-end;
+
+    }
+    &-buttons {
+      display: flex;
+      align-items: center;
+      margin-left: 20px;
+    }
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 111px;
+      position: relative;
+      img {
+        width: 100%;
+        transition: 0.3s ease;
+        &.light {
+          position: absolute;
+          top: 0;
+          left: 0;
+          opacity: 0;
+        }
+      }
+    }
+    &-info {
+      display: flex;
+      align-items: center;
+      margin-left: 30px;
+      span {
+        width: 16px;
+        display: flex;
+        margin-right: 8px;
+        img {
+          width: 100%;
+        }
+      }
+      p {
+        flex: 1;
+        color: #4d4641;
+      }
+      .button {
+        margin-left: 40px;
+      }
+    }
+  }
+}
+// 1180px
+@mixin header-xlg-xxlg {
+  .header {
+    &__inner {
+      &-logo {
+        width: 100px;
+      }
+      &-main {
+        width: calc(100% - 110px);
+      }
+    }
+  }
+}
+// 1024px
+@mixin header-lg-xlg {
+  .header {
+    padding: 0;
+    background-color: $white;
+    &.big {
+      background-color: $white;
+      .header {
+        &__inner {
+          padding: 0;
+          height: 60px;
+          border: unset;
+          &-logo {
+            img {
+              opacity: 1;
+              &.light {
+                opacity: 0;
+              }
+            }
+          }
+        }
+      }
+      .nav {
+        &__inner {
+          &-link {
+            color: $textColor;
+            &::before {
+              border-color: $textColor;
+            }
+          }
+          &-buttons {
+            &::before {
+              background-color: $textColor;
+            }
+          }
+        }
+      }
+      .search {
+        &Btn {
+          svg {
+            color: $textColor;
+          }
+        }
+      }
+      .basket {
+        &Btn {
+          &__icon {
+            color: $textColor;
+          }
+        }
+      }
+    }
+    &.sticky {
+      box-shadow: 0px 5px 8px 0px #00000021;
+    }
+    &__inner {
+      background-color: transparent;
+      border-radius: unset;
+      height: 60px;
+      box-shadow: unset;
+      &-main {
+        width: unset;
+      }
+      &-buttons {
+        & > .button {
+          display: none;
+        }
+      }
+      &-info {
+        margin: 0 !important;
+        & > span,
+        p {
+          display: none;
+        }
+        .button {
+          margin: 0 !important;
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &__inner {
+      height: 60px;
+      box-sizing: border-box;
+      &-logo {
+        width: 90px;
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

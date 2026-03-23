@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_5965" data-name="Path 5965" d="M0,.637H13.317V-22.19H0Z" transform="translate(0 22.19)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Group_5329" data-name="Group 5329" transform="translate(-20704 22184)">
+    <path id="Rohigya1_1" data-name="Rohigya1 1" d="M0,0H42a8,8,0,0,1,8,8V50a0,0,0,0,1,0,0H8a8,8,0,0,1-8-8V0A0,0,0,0,1,0,0Z" transform="translate(20704 -22184)" fill="none"/>
+    <g id="Group_5321" data-name="Group 5321" transform="translate(20723 -22170)">
+      <g id="Group_5320" data-name="Group 5320" transform="translate(0 0)" clip-path="url(#clip-path)">
+        <g id="Group_5318" data-name="Group 5318" transform="translate(0 4.755)">
+          <path id="Path_5963" data-name="Path 5963" d="M.292.106V.1L-.241-3.065a.671.671,0,0,0-.618-.643H-4.064A.088.088,0,0,0-4.1-3.7h0a6.187,6.187,0,0,0-6.071,6.176.951.951,0,0,0,.952.952.951.951,0,0,0,.951-.952A4.476,4.476,0,0,1-4.939-1.8L-7.3,7.8a.678.678,0,0,0,.464.839.636.636,0,0,0,.107.022h1.793v4.756a.951.951,0,0,0,.951.952.951.951,0,0,0,.952-.952V8.657h.952v4.756a.951.951,0,0,0,.951.952.951.951,0,0,0,.952-.952V8.086a2.8,2.8,0,0,0,.851-1.45A3.339,3.339,0,0,0,3.033,2.548,3.341,3.341,0,0,0,.292.106M1.415,3.825l-.123.129-.642.666-.585.6a.344.344,0,0,1-.487.008l-.008-.008-.694-.718-.532-.551-.124-.129A1.1,1.1,0,0,1-1.758,2.28a1.042,1.042,0,0,1,1.473.05l.006.006.1.1.095-.1a1.092,1.092,0,0,1,.442-.281,1.013,1.013,0,0,1,1.037.224,1.1,1.1,0,0,1,.024,1.545" transform="translate(10.171 3.708)" fill="#fff"/>
+        </g>
+        <g id="Group_5319" data-name="Group 5319" transform="translate(6.183 0)">
+          <path id="Path_5964" data-name="Path 5964" d="M.053,0a1.9,1.9,0,1,1-1.9,1.9A1.9,1.9,0,0,1,.053,0" transform="translate(1.849)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
